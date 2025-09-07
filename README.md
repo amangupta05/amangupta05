@@ -5,48 +5,50 @@
 
 <div align="center">
 
-**Aman Gupta** | Software Engineer  
-Cloud-Native Architectures · High-Performance Microservices · CI/CD Automation  
+**Aman Gupta** | Machine Learning Engineer  
+Building Production-Grade LLM & AI Systems | Cloud (AWS, GCP, Azure) | RAG • LangChain • PyTorch • TensorFlow
 
-_Versatile engineer with 3+ years building scalable, fault-tolerant systems in AWS, GCP, and Azure. Passionate about clean architecture, observability, and driving reliability at scale._
+I am a Machine Learning Engineer passionate about building and deploying AI-driven solutions that solve real-world problems. With hands-on experience in large language models (LLMs), retrieval-augmented generation (RAG), and deep learning frameworks like PyTorch and TensorFlow, I focus on delivering production-grade systems that scale.
+
+My background spans cloud platforms (AWS, GCP, Azure), MLOps pipelines, and end-to-end model development—from data preprocessing and feature engineering to model training, deployment, and monitoring. I have also worked on integrating LangChain-based applications, enhancing AI-powered solutions with context-aware capabilities.
+
+Beyond technical expertise, I thrive in collaborative environments where I can align cutting-edge research with business needs, ensuring solutions are not only innovative but also impactful.
+
+I’m always eager to explore emerging technologies in AI/ML, cloud-native engineering, and automation, while contributing to teams that value innovation, scalability, and performance.
 
 </div>
 
 ---
-
 ## 🚀 Skills & Technologies
 
 <p align="center">
-  <strong>Languages:</strong> Python · JavaScript (Node.js) · Java · TypeScript · SQL · Bash  
-  <strong>Frameworks:</strong> FastAPI · Flask · Express.js · Spring Boot · React · Redux  
-  <strong>Cloud & DevOps:</strong> AWS (Lambda, EKS, CloudFormation) · GCP · Azure · Docker · Kubernetes · Terraform · Helm · GitHub Actions  
-  <strong>Databases:</strong> PostgreSQL · MySQL · MongoDB · DynamoDB · Redis  
-  <strong>Testing & Monitoring:</strong> PyTest · Jest · Prometheus · Grafana · Datadog · ELK  
-  <strong>Security:</strong> OAuth2 · JWT · IAM · RBAC · OWASP Top 10  
-  <strong>AI/ML & APIs:</strong> TensorFlow · PyTorch · Scikit-learn · Hugging Face · OpenAI APIs  
+  <strong>AI/ML & Data Science:</strong> PyTorch · TensorFlow · Scikit-learn · Hugging Face · LangChain · LLMs (Llama 3, GPT-4o) · RAG · Vision AI (OpenCV, GANs) · MLflow
+  <strong>Cloud & MLOps:</strong> AWS (SageMaker, S3, Bedrock) · Azure (Azure ML, OpenAI) · GCP (Vertex AI, GKE) · Docker · Kubernetes · CI/CD (GitHub Actions) · Airflow · DVC
+  <strong>Frameworks & APIs:</strong> FastAPI · Flask · gRPC · OpenAPI
+  <strong>Databases:</strong> PostgreSQL (pgvector) · MySQL · MS SQL Server · MongoDB · Snowflake · Vector DBs (Milvus, Weaviate) · Redis
+  <strong>Big Data & Distributed Systems:</strong> Apache Spark · Apache Kafka · Hadoop · Dask · Ray
+  <strong>Languages:</strong> Python · R · SQL · C++ · Bash
 </p>
 
 ---
 
 <details>
-  <summary><strong>📂 Featured Projects & Experience</strong></summary>
+  <summary><strong>📂 Professional Experience</strong></summary>
   <br />
 
-  ### Goldman Sachs Group, Inc. · Software Engineer (Jan 2025 – Present)
-  - Built modular microservices in Python (FastAPI) & Node.js, cutting new-feature dev time by 40%.  
-  - Automated CI/CD with GitHub Actions, Terraform & Docker to enable daily releases while retaining 99.99% uptime.  
-  - Integrated Prometheus & Grafana for proactive monitoring; reduced MTTR by 60%.  
-  - Led security hardening (JWT auth, rate limiting, RBAC) to pass internal compliance audit.  
-  - Embedded Python-based ML inference into APIs for real-time fraud scoring (+22% accuracy).
+  ### Leena AI · ML Engineer (Aug 2024 – Present)
+  - Developed fraud detection models in Python & PyTorch, boosting accuracy by 22% and cutting false positives by 30%.
+  - Deployed models as low-latency APIs with Flask & FastAPI, reducing inference time by 30% for real-time applications.
+  - Built a reproducible MLOps pipeline using Docker, MLflow, and AWS SageMaker, accelerating deployment cycles by 40%.
+  - Enhanced model generalization by 18% through advanced feature engineering and hyperparameter tuning.
 
-  ### Mastercard Incorporated · Software Engineer (Jan 2021 – Dec 2022)
-  - Refactored monolith to microservices (Flask & Spring Boot), improving fault isolation; 45% faster recovery.  
-  - Developed Kafka-driven, real-time payment tracking pipelines; boosted transparency across business lines.  
-  - Rebuilt ETL pipelines with AWS Lambda & Python, saving \$100K/year in operational costs.  
-  - Optimized PostgreSQL/MongoDB schemas & queries; slashed report latency by 70%.  
-  - Championed test automation (93% coverage) and mentored 3 junior devs to mid-level roles.
+  ### Accenture · ML Engineer (Feb 2021 – Dec 2022)
+  - Built supply chain forecasting models with Scikit-learn, improving prediction accuracy by 18%.
+  - Automated document classification using spaCy & Hugging Face, slashing manual processing workload by 40%.
+  - Developed a computer vision system with OpenCV, increasing manufacturing defect detection accuracy by 25%.
+  - Engineered end-to-end ML workflows on Snowflake & BigQuery, cutting data processing time by 35%.
 
-  ### Other Highlights
+</details>  ### Other Highlights
   - **CI/CD Pipeline Automation:** Architected end-to-end workflows with GitHub Actions, Terraform, and Helm.  
   - **Decentralized Emergency Response:** Prototype using Fetch.ai & LangChain, improving dispatch efficiency by 30%.  
   - **Multi-Modal VAE:** Achieved 95% reconstruction accuracy on MNIST-SVHN with a custom MMVAE.
@@ -76,8 +78,8 @@ _Versatile engineer with 3+ years building scalable, fault-tolerant systems in A
 
 ## 🤝 Let’s Connect!
 
-- 🔗 [Portfolio](https://amangupta47.vercel.app/)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/aman-gupta5/)  
-- 📧 <a href="mailto:aman@gmail.com">aman5170846@gmail.com</a>  
+- 🔗 [Portfolio](https://amangupt05.vercel.app/)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/aman-gupta05/)  
+- 📧 <a href="mailto:amangupta512001@gmail.com">amangupta512001@gmail.com</a>  
 
 Feel free to reach out for collaborations on backend systems, cloud-native data platforms, or AI/ML integrations!
