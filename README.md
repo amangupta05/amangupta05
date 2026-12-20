@@ -1,85 +1,74 @@
+<h1 align="center">Hi, I'm Aman</h1>
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=amangupta05&style=plastic&color=blueviolet" alt="Profile Views"/>
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt="Contribution Grid"/>
+  <strong>Forward Deployed AI Engineer</strong> · LLM Systems, Agents & MCP · Delhi NCR, India
 </p>
 
-<div align="center">
-
-**Aman Gupta** | Machine Learning Engineer  
-Building Production-Grade LLM & AI Systems | Cloud (AWS, GCP, Azure) | RAG • LangChain • PyTorch • TensorFlow
-
-I am a Machine Learning Engineer passionate about building and deploying AI-driven solutions that solve real-world problems. With hands-on experience in large language models (LLMs), retrieval-augmented generation (RAG), and deep learning frameworks like PyTorch and TensorFlow, I focus on delivering production-grade systems that scale.
-
-My background spans cloud platforms (AWS, GCP, Azure), MLOps pipelines, and end-to-end model development—from data preprocessing and feature engineering to model training, deployment, and monitoring. I have also worked on integrating LangChain-based applications, enhancing AI-powered solutions with context-aware capabilities.
-
-Beyond technical expertise, I thrive in collaborative environments where I can align cutting-edge research with business needs, ensuring solutions are not only innovative but also impactful.
-
-I’m always eager to explore emerging technologies in AI/ML, cloud-native engineering, and automation, while contributing to teams that value innovation, scalability, and performance.
-
-</div>
-
----
-## 🚀 Skills & Technologies
-
 <p align="center">
-  <strong>AI/ML & Data Science:</strong> PyTorch · TensorFlow · Scikit-learn · Hugging Face · LangChain · LLMs (Llama 3, GPT-4o) · RAG · Vision AI (OpenCV, GANs) · MLflow
-  <strong>Cloud & MLOps:</strong> AWS (SageMaker, S3, Bedrock) · Azure (Azure ML, OpenAI) · GCP (Vertex AI, GKE) · Docker · Kubernetes · CI/CD (GitHub Actions) · Airflow · DVC
-  <strong>Frameworks & APIs:</strong> FastAPI · Flask · gRPC · OpenAPI
-  <strong>Databases:</strong> PostgreSQL (pgvector) · MySQL · MS SQL Server · MongoDB · Snowflake · Vector DBs (Milvus, Weaviate) · Redis
-  <strong>Big Data & Distributed Systems:</strong> Apache Spark · Apache Kafka · Hadoop · Dask · Ray
-  <strong>Languages:</strong> Python · R · SQL · C++ · Bash
+  <a href="https://www.linkedin.com/in/aman-gupta05/">LinkedIn</a> ·
+  <a href="mailto:amangupta200151@gmail.com">Email</a>
 </p>
 
 ---
 
-<details>
-  <summary><strong>📂 Professional Experience</strong></summary>
-  <br />
+I build AI systems that are allowed to change things in production, and I sit with the customers who use them.
 
-  ### Leena AI · ML Engineer (Aug 2024 – Present)
-  - Developed fraud detection models in Python & PyTorch, boosting accuracy by 22% and cutting false positives by 30%.
-  - Deployed models as low-latency APIs with Flask & FastAPI, reducing inference time by 30% for real-time applications.
-  - Built a reproducible MLOps pipeline using Docker, MLflow, and AWS SageMaker, accelerating deployment cycles by 40%.
-  - Enhanced model generalization by 18% through advanced feature engineering and hyperparameter tuning.
+Right now that means two things at [Atom11](https://www.atom11.co/): **Ask Neo**, a text-to-SQL analyst over 158M+ rows, and an **MCP platform** where customers approve changes to their live accounts from inside Claude and ChatGPT.
 
-  ### Accenture · ML Engineer (Feb 2021 – Dec 2022)
-  - Built supply chain forecasting models with Scikit-learn, improving prediction accuracy by 18%.
-  - Automated document classification using spaCy & Hugging Face, slashing manual processing workload by 40%.
-  - Developed a computer vision system with OpenCV, increasing manufacturing defect detection accuracy by 25%.
-  - Engineered end-to-end ML workflows on Snowflake & BigQuery, cutting data processing time by 35%.
+## The problem I find most interesting
 
-</details>  ### Other Highlights
-  - **CI/CD Pipeline Automation:** Architected end-to-end workflows with GitHub Actions, Terraform, and Helm.  
-  - **Decentralized Emergency Response:** Prototype using Fetch.ai & LangChain, improving dispatch efficiency by 30%.  
-  - **Multi-Modal VAE:** Achieved 95% reconstruction accuracy on MNIST-SVHN with a custom MMVAE.
+Letting an LLM read data is easy. Letting it write is where the engineering starts. Every write on our platform goes through the same path:
 
-</details>
+```mermaid
+flowchart LR
+    A[Assistant proposes] --> B[Policy checks]
+    B --> C[Customer sees a preview diff]
+    C -->|approves| D[Recheck live values]
+    D --> E[Execute]
+    E --> F[Read back and audit]
+    F --> G[Undo stays available]
+    C -->|declines| H[Cancelled, nothing changes]
+```
 
----
+That path now covers **58 production action types**, from a single edit to creating a whole campaign. In one measured week, users confirmed **998 batches** across **78 accounts** and applied **9,400+ changes**. 99.7% of those confirmations passed the post-write audit.
 
-## 🎓 Education & Certifications
+## Things production taught me
 
-- **M.S. in Machine Learning**, Stevens Institute of Technology (Dec 2024)  
-- **B.Tech in Computer Science**, Kurukshetra University (May 2022)  
+- **Undo is not the mirror image of do.** We capped how far one change could move a value. Then I found that reversing a 50% cut needs a 100% increase, so the cap blocked our own undo. Undo is now exempt from relative caps.
+- **"Last updated" rarely means what you think.** A customer's pause requests kept getting rejected as stale. The timestamp recorded the last *change*, not the last *sync*. I replaced it with a freshness check based on the agreed sync schedule and merged the fix the same day.
+- **Unit tests don't catch wrong answers.** Text-to-SQL went from **16/38 to 36/38** on a fixed evaluation set only after I replaced free-form SQL with typed query plans and checked every answer against an independent database query. Those checks caught five classes of silent errors.
+- **Time zones will find you.** I traced a scheduler outage to an infinite loop that triggered at a daylight saving change.
+- **The best evaluation cases come from customers.** 100+ of ours started as real conversations and account managers' playbooks.
 
-- **AWS Certified Data Engineering Associate**  
-- **Microsoft Certified AI Engineer Associate**
+## How I work
 
----
+- I start from the customer's problem: discovery calls, onboarding, and debugging on their live accounts.
+- I don't trust a number until something independent agrees with it.
+- A human approves anything that changes state, and sees exactly what will change first.
+- I build with Claude Code, Codex and Cursor, then review everything, often with a second model as an adversarial reviewer.
 
-## 📊 GitHub Stats
+## Where I've been
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amangupta05&show_icons=true&theme=dracula&count_private=true&hide=stars,issues,contribs" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amangupta05&theme=dracula" alt="GitHub Streak" />
-</p>
+| When | Where | What |
+| --- | --- | --- |
+| Apr 2026 – now | **Atom11** · Forward Deployed AI Engineer | Lead Ask Neo and the MCP platform. Own roadmap and architecture, run customer discovery and onboarding, trained and managed two interns. Demoed the connector to 50+ advertisers at the 2026 Amazon Ads summit in New Delhi. |
+| Dec 2023 – Jan 2026 | **UnitedHealth Group** · Gen AI / ML Engineer | Architected a production clinical RAG system on Azure OpenAI: query accuracy up 24%, manual review time down 38%, hallucination rate down 27%. Defined HIPAA guardrails with clinicians and security teams. |
+| Sep 2021 – Dec 2022 | **Accenture** · ML Engineer | Cut ETL time by 45% on a multi-TB Delta Lake. Built a churn model (F1 up 19%) and the Airflow and MLflow pipelines around it. |
 
----
+**Education:** M.S. in Machine Learning, Stevens Institute of Technology (2024, GPA 3.80) · B.Tech in Computer Science, UIET Kurukshetra University (2022)
 
-## 🤝 Let’s Connect!
+**Certifications:** Azure AI Engineer Associate · AWS Certified Data Engineer Associate
 
-- 🔗 [Portfolio](https://amangupt05.vercel.app/)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/aman-gupta05/)  
-- 📧 <a href="mailto:amangupta512001@gmail.com">amangupta512001@gmail.com</a>  
+## Toolbox
 
-Feel free to reach out for collaborations on backend systems, cloud-native data platforms, or AI/ML integrations!
+**LLM systems:** text-to-SQL, RAG, MCP servers (read and write), tool calling, policy engines, structured outputs, prompt caching, OpenAI API, Anthropic Claude, LangGraph
+
+**Evaluation and observability:** database-oracle verification, offline and online evals, LLM judges, Langfuse, CloudWatch, Azure Monitor, cost and latency telemetry
+
+**Backend and data:** Python, SQL, Django, Celery, PostgreSQL, AWS Athena, Redis/Valkey, Databricks, PySpark, Delta Lake, Azure OpenAI, Azure AI Search, Docker, Airflow, MLflow
+
+**Safety and governance:** OAuth scopes, tenant isolation, idempotency, audit trails, PHI/HIPAA, SQL safety
+
+## Talk to me about
+
+MCP servers that write, human approval for agents, evaluating text-to-SQL, or what forward deployed engineering looks like day to day. Most of my work lives in private repositories, so the fastest way to see it is to ask: [LinkedIn](https://www.linkedin.com/in/aman-gupta05/) or [email](mailto:amangupta200151@gmail.com).
